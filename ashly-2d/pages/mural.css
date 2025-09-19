@@ -1,0 +1,115 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+}
+#main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#geral {
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 800px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+
+#header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#header h1 {
+    font-size: 2.5rem;
+    color: #a3058e;
+    margin: 0;
+}
+
+/* Estilo para o formulário */
+#formulario_mural {
+    background-color: #ffbcf2a0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+#formulario_mural label {
+    display: block;
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+#formulario_mural input[type="text"],
+#formulario_mural textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+#formulario_mural textarea {
+    resize: vertical;
+    height: 150px;
+}
+
+#formulario_mural input[type="submit"] {
+    background-color: #cb5998;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+#formulario_mural input[type="submit"]:hover {
+    background-color: #580633;
+}
+
+.rodape{
+    color: #8d406b;
+    display: flex;
+    justify-content: center;
+}
+
+.preço{
+    margin-bottom: 30px;
+}
+
+.hihihiha {
+    margin: 10px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hihihiha input[type="file"] {
+    display: none;
+}
+
+
+.hihihiha label {
+    display: inline-block;
+    background: #d63384; 
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
